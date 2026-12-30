@@ -1,0 +1,30 @@
+/* Shared spacing for this page */
+.page-intro { padding: 80px 0 40px; }
+main section + section { margin-top: 48px; }
+h2, h3 { font-family: "Space Grotesk", Arial, sans-serif; margin-bottom: 12px; }
+/* Cards with hover effect */
+.card {
+    padding: 26px;
+    border: 1px solid #e4e7df;
+    border-radius: 20px;
+    background: #fff;
+    font-style: normal;
+    transition: transform 180ms ease, box-shadow 180ms ease;
+}
+.card:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(32, 35, 31, .1); }
+.cta { padding: 36px; border-radius: 24px; background: #e8eddf; text-align: center; }
+/* Contact layout */
+.contact-grid { display: grid; grid-template-columns: 1fr 1.5fr; align-items: start; gap: 24px; }
+address p { margin-top: 12px; overflow-wrap: anywhere; }
+/* Form fields */
+form { display: flex; flex-direction: column; gap: 8px; }
+label { font-weight: 700; }
+input, textarea {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 12px;
+    border: 1px solid #cfd5c6;
+    border-radius: 10px;
+}
+input:focus, textarea:focus { border-color: #7cae35; background: #fbfdf7; }
+@media (max-width: 700px) { .contact-grid { grid-template-columns: 1fr; } }
